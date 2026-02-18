@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .form-container {
+      max-width: 1200px;
+      margin: 30px auto;
+      background-color: #001925;
+      padding: 30px;
+      border-left: 5px solid #caf438;
+      color: white;
+      font-family: Arial, sans-serif;
+      overflow-x: auto;
+      clip-path: polygon(
+        0 0,
+        100% 0,
+        100% calc(100% - 20px),
+        calc(100% - 20px) 100%,
+        0 100%
+      );
+    }
+    .heading { font-size: 1.5rem; font-weight: 800; margin-bottom: 10px; display:block; }
+    .c1 { color: #d3f35f; margin-bottom: 15px; display:block; }
+    table { border-collapse: collapse; min-width: 1000px; width: 100%; margin-top: 20px; }
+    th, td { border: 1px solid #caf438; padding: 10px; text-align: center; white-space: nowrap; }
+    th { background-color: #002733; color: #caf438; }
+    td { background-color: #013747; color: #ffffff; }
+    tr:hover td { background-color: #005060; }
+  </style>
+</head>
+<body>
+<div class="form-container">
+  <span class="heading">Admin Dashboard</span>
+  <span class="c1">All Submitted Feedback</span>
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th><th>Email</th><th>Phone</th><th>Role</th><th>Category</th>
+        <th>Rating</th><th>Message</th><th>Contact</th><th>Time</th>
+      </tr>
+    </thead>
+    <tbody id="tableData"></tbody>
+  </table>
+</div>
+<script>
+function loadFeedback() {
+  fetch("http://localhost:5000/feedbacks")
+    .then(res => res.json())
+    .then(data => {
+      const table = document.getElementById("tableData");
+      table.innerHTML = "";
+      data.forEach(f => {
+        table.innerHTML += `<tr>
+          <td>${f.name}</td>
+          <td>${f.email}</td>
+          <td>${f.phone}</td>
+          <td>${f.role}</td>
+          <td>${f.category}</td>
+          <td>${"⭐".repeat(f.rating)}</td>
+          <td>${f.message}</td>
+          <td>${f.contactBack ? "Yes" : "No"}</td>
+          <td>${f.time}</td>
+        </tr>`;
+      });
+    })
+    .catch(err => console.error(err));
+}
+loadFeedback();
+setInterval(loadFeedback, 5000);
+</script>
+</body>
+</html>

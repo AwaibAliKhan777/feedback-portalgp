@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Feedback Portal</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    #successMsg {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background-color: #4BB543;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 5px;
+      font-weight: bold;
+      z-index: 1000;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+    }
+    #successMsg.show {
+      opacity: 1;
+      pointer-events: auto;
+    }
+  </style>
+</head>
+<body>
+<div class="form-container">
+  <span class="heading">Feedback Portal</span>
+  <span class="c1">We value your feedback</span>
+  <form id="feedbackForm">
+    <input class="input" type="text" id="name" placeholder="Your Name" required>
+    <input class="input" type="email" id="email" placeholder="Your Email" required>
+    <input class="input" type="text" id="phone" placeholder="Phone Number">
+    <select class="input" id="role" required>
+      <option value="">Select Role</option>
+      <option>Student</option>
+      <option>Teacher</option>
+      <option>Employee</option>
+    </select>
+    <select class="input" id="category" required>
+      <option value="">Feedback Category</option>
+      <option>Suggestion</option>
+      <option>Complaint</option>
+      <option>Appreciation</option>
+    </select>
+    <input class="input" type="number" id="rating" min="1" max="5" placeholder="Rating (1–5)" required>
+    <textarea class="textarea" id="message" placeholder="Write your feedback..." required></textarea>
+    <span class="c2">
+      <input type="checkbox" id="contactBack"> Allow us to contact you
+    </span>
+    <div class="button-container">
+      <button type="submit" class="send-button">Submit</button>
+      <div class="reset-button-container">
+        <div class="reset-button" onclick="document.getElementById('feedbackForm').reset()">Reset</div>
+      </div>
+    </div>
+  </form>
+</div>
+<div id="successMsg">Feedback submitted successfully!</div>
+<script src="script.js"></script>
+</body>
+</html>

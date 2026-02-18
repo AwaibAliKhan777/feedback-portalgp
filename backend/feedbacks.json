@@ -1,0 +1,68 @@
+[
+  {
+    "name": "AWAIB ALI KHAN",
+    "email": "awaibkhan1320@gmail.com",
+    "phone": "898765432",
+    "role": "Student",
+    "category": "Suggestion",
+    "rating": "4",
+    "message": "PERFECTLY working",
+    "contactBack": true,
+    "time": "30/1/2026, 10:49:29 pm"
+  },
+  {
+    "name": "Anurag Jain",
+    "email": "anurag23@gmail.com",
+    "phone": "6789765432",
+    "role": "Student",
+    "category": "Suggestion",
+    "rating": "4",
+    "message": "awesome",
+    "contactBack": true,
+    "time": "30/1/2026, 10:50:29 pm"
+  },
+  {
+    "name": "Amit Urmaliya",
+    "email": "amit43@gmail.com",
+    "phone": "65732348982",
+    "role": "Student",
+    "category": "Suggestion",
+    "rating": "4",
+    "message": "project work successfully",
+    "contactBack": true,
+    "time": "30/1/2026, 10:51:41 pm"
+  },
+  {
+    "name": "AWAIB ALI KHAN",
+    "email": "awaibkhan1320@gmail.com",
+    "phone": "6789765432",
+    "role": "Student",
+    "category": "Appreciation",
+    "rating": "5",
+    "message": "Perfectly Working ",
+    "contactBack": true,
+    "time": "1/2/2026, 5:55:06 pm"
+  },
+  {
+    "name": "Anurag Jain",
+    "email": "anurag23@gmail.com",
+    "phone": "8765432187",
+    "role": "Student",
+    "category": "Appreciation",
+    "rating": "5",
+    "message": "Perfectly work from Anurag side ",
+    "contactBack": true,
+    "time": "1/2/2026, 5:56:29 pm"
+  },
+  {
+    "name": "Amit Urmaliya",
+    "email": "amit43@gmail.com",
+    "phone": "7865432167",
+    "role": "Student",
+    "category": "Appreciation",
+    "rating": "5",
+    "message": "Perfectly work from amit side",
+    "contactBack": true,
+    "time": "1/2/2026, 5:57:27 pm"
+  }
+]

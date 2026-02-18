@@ -1,0 +1,98 @@
+body {
+  background-color: #001925;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  color: white;
+  margin: 0;
+}
+.form-container {
+  max-width: 420px;
+  margin: 60px auto;
+  background-color: #001925;
+  padding: 25px;
+  border-left: 5px solid #caf438;
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% calc(100% - 20px),
+    calc(100% - 20px) 100%,
+    0 100%
+  );
+}
+.heading {
+  display: block;
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+.c1 {
+  color: #d3f35f;
+  margin-bottom: 15px;
+  display: block;
+}
+.c2 {
+  margin-bottom: 15px;
+  display: block;
+}
+.input,
+select {
+  width: 100%;
+  padding: 8px;
+  background: #002733;
+  border: none;
+  color: #caf438;
+  margin-bottom: 12px;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+.textarea {
+  width: 100%;
+  min-height: 100px;
+  padding: 8px;
+  background: #013747;
+  border: none;
+  color: #caf438;
+  margin-bottom: 12px;
+  resize: none;
+}
+.input:focus,
+.textarea:focus {
+  outline: none;
+  border-left: 5px solid #caf438;
+}
+.button-container {
+  display: flex;
+  gap: 10px;
+}
+.send-button {
+  flex: 70%;
+  background: #caf438;
+  padding: 8px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+.reset-button-container {
+  flex: 30%;
+}
+.reset-button {
+  padding: 8px;
+  text-align: center;
+  border: 1px solid #caf438;
+  cursor: pointer;
+}
+.table-wrapper {
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+th,
+td {
+  border: 1px solid #caf438;
+  padding: 6px;
+  text-align: center;
+  font-size: 0.85rem;
+}
